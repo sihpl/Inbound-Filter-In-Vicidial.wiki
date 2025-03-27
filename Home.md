@@ -13,3 +13,5 @@ exten => _X.,n,Hangup()
 
 
 
+cd /usr/src/
+mkdir agi-scripts
